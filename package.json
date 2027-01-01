@@ -1,0 +1,35 @@
+{
+  "name": "megatopia",
+  "version": "1.0.0",
+  "description": "An interactive jewellery studio and cinematic storefront",
+  "scripts": {
+    "test": "node tests/store.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test:experience": "node tests/experience.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource/bodoni-moda": "^6.0.2",
+    "@fontsource/cormorant-garamond": "^6.0.3",
+    "@fontsource/italiana": "^6.0.0",
+    "@fontsource/manrope": "^6.0.1",
+    "lenis": "^1.3.32",
+    "lucide-react": "^1.98.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}
